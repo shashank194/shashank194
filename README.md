@@ -115,9 +115,10 @@ Language share reflects published code, not proficiency. The card needs public s
 I’m interested in exchanging design notes on FPGA signal chains, RTL verification, and hardware interfaces.
 
 <p>
-  <a href="https://github.com/shashank194">GitHub · @shashank194</a>
-  <!-- &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/YOUR_HANDLE/">LinkedIn</a> -->
-  <!-- &nbsp;·&nbsp; <a href="mailto:YOUR_EMAIL@example.com">Professional email</a> -->
+  <strong>Email:</strong> <a href="mailto:shashankcr194@gmail.com">shashankcr194@gmail.com</a><br />
+  <strong>Phone:</strong> <a href="tel:+919019756643">+91 90197 56643</a><br />
+  <strong>GitHub:</strong> <a href="https://github.com/shashank194">@shashank194</a>
+  <!-- <br /><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/YOUR_HANDLE/">Shashank</a> -->
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=shashank194&amp;label=Profile%20views&amp;color=135BA5&amp;style=flat-square" alt="Estimated profile views, not unique visitors" />

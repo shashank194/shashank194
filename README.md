@@ -5,16 +5,54 @@
   <strong>From sampled signals to cycle-accurate RTL.</strong>
 </p>
 <p align="center">
-  <a href="https://github.com/shashank194">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shashank-c-r-924b83254/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="#featured-engineering-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#professional-experience">Experience</a> &nbsp;·&nbsp;
+  <a href="#education">Education</a> &nbsp;·&nbsp;
   <a href="#connect-with-me">Contact</a>
 </p>
 
 ## About me
 
-I’m Shashank, an FPGA / RTL Design Engineer at **N Space Tech**. My interests span digital electronics, embedded systems, and signal processing for digital communications.
+I’m **Shashank C R**, an FPGA Design Engineer at **N Space Tech**. I work on digital signal processing and RTL design, from capturing ADC samples to moving data through FPGA pipelines.
 
-I’m particularly interested in what happens between an ADC sample and a usable result. How many bits should a filter keep? What happens when the next stage stalls? Those questions shape how I think about RTL and verification.
+Two questions guide my verification work: Does the hardware produce the same samples as the reference model? What happens when the next stage stops accepting data?
+
+## Featured engineering projects
+
+### 10× polyphase FIR interpolator
+
+I implemented a 100-tap filter in Verilog using ten phases of ten taps each. It raises the sample rate from **10 MSPS to 100 MSPS**.
+
+- **Simulation:** All 5,400 RTL output samples matched the Python and C models across single-tone, mixed-tone, golden-vector and impulse tests.
+- **Hardware:** I captured input and output waveforms, valid signals and saturation events on a ZC702 using the Vivado Integrated Logic Analyzer.
+
+[View the FIR design and hardware results on LinkedIn](https://www.linkedin.com/posts/shashank-c-r-924b83254_fpga-veriloghdl-python-activity-7523427307206946816-mkfT)
+
+### Four-channel AD9653 acquisition on Zynq-7000
+
+I built an LVDS receiver that combines four 16-bit samples into a 64-bit AXI4-Stream transfer. An asynchronous FIFO connects the ADC and DMA clock domains.
+
+**Verification status:** All 12 ADC-to-FIFO simulation checks passed at 125 MSPS, including backpressure, overflow detection and reset recovery. The design routed in Vivado 2026.1, but input hold timing remains open. I haven’t tested it on hardware.
+
+### RTL and analog IC design
+
+- [**16-bit Verilog ALU**](https://www.linkedin.com/posts/shashank-c-r-924b83254_fpga-vlsi-rtldesign-activity-7398780430684082176-AGEG) — I simulated and synthesized arithmetic, logic and shift operations in Vivado, with flags for zero, carry, negative results and overflow.
+- [**CMOS differential amplifier**](https://www.linkedin.com/posts/shashank-c-r-924b83254_differentialpairamplifierreportshashank-activity-7462422801472294912-LyuJ) — I designed an NMOS differential pair with a PMOS active load in Cadence Virtuoso. I checked the layout against the schematic and ran post-layout simulations with extracted parasitics.
+
+## Professional experience
+
+| Role | Organization | Period |
+| :--- | :--- | :--- |
+| FPGA Design Engineer | N Space Tech | Sep 2026 – Present |
+| Analyst · VLSI | Capgemini Engineering | Nov 2025 – May 2026 |
+| System Design Engineer | Traxmic Solutions | Dec 2024 – May 2025 |
+| Java Intern | VaultofCodes | Oct 2023 – Nov 2023 |
+
+## Education
+
+**Bachelor of Engineering in Electronics and Communication Engineering**<br />
+New Horizon College of Engineering, Bengaluru · 2021–2025
 
 ## Technical expertise
 
@@ -31,60 +69,13 @@ I’m particularly interested in what happens between an ADC sample and a usable
 | DSP &amp; signal processing | Fixed-point arithmetic, FIR filters, decimation, interpolation, ADC/DAC interfacing |
 | Communication protocols | AXI4, AXI4-Lite, AXI4-Stream, UART, SPI, I²C, Ethernet |
 | EDA &amp; development tools | FPGA synthesis and implementation, RTL simulation, signal modeling and circuit analysis |
-| Programming languages | Verilog and SystemVerilog for hardware description; MATLAB for signal modeling |
-
-## Featured engineering projects
-
-**Proposed designs** · Each brief describes a design goal and a question to test. These are not published implementations or measured results.
-
-<table width="100%">
-  <tr>
-    <td>
-      <strong><code>01</code> &nbsp; FPGA-based FIR filter design</strong><br />
-      Compare a direct-form pipeline with a folded implementation for symmetric coefficients.<br />
-      <em>Verification question:</em> How many multipliers can coefficient symmetry save at the same sample rate, and what happens to latency?
-      <!-- <br /><a href="FIR_REPO_URL">Repository</a> -->
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong><code>02</code> &nbsp; DSP decimation and interpolation</strong><br />
-      Explore polyphase FIR structures for changing sample rates.<br />
-      <em>Verification question:</em> Do tones near the band edge meet the alias and image rejection targets after conversion?
-      <!-- <br /><a href="MULTIRATE_REPO_URL">Repository</a> -->
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong><code>03</code> &nbsp; Golay complementary sequence processing</strong><br />
-      Correlate each sequence in a Golay pair with its own reference, then sum the aligned outputs.<br />
-      <em>Verification question:</em> Do the nonzero-lag sidelobes cancel in the ideal case? What remains when the two paths have different gains?
-      <!-- <br /><a href="GOLAY_REPO_URL">Repository</a> -->
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong><code>04</code> &nbsp; UART / SPI / AXI interface development</strong><br />
-      Connect UART and SPI peripherals to an AXI4-Lite register bank with status flags and FIFOs.<br />
-      <em>Verification question:</em> If the AXI write address and data arrive on different cycles, does each accepted write enqueue exactly one word?
-      <!-- <br /><a href="INTERFACES_REPO_URL">Repository</a> -->
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong><code>05</code> &nbsp; ADC data acquisition and processing</strong><br />
-      Buffer continuous ADC samples before streaming them into an FPGA processing pipeline.<br />
-      <em>Verification question:</em> How long can the downstream logic stall before the FIFO fills, and how should software detect sample loss?
-      <!-- <br /><a href="ADC_REPO_URL">Repository</a> -->
-    </td>
-  </tr>
-</table>
+| Programming languages | Verilog and SystemVerilog for hardware design; Python, C and MATLAB for reference models |
 
 ## Engineering tools
 
-- **RTL implementation and simulation** · Xilinx Vivado, QuestaSim
+- **RTL implementation and simulation** · Vivado, XSim, QuestaSim
 - **DSP modeling** · MATLAB / Simulink
-- **Schematic design and circuit simulation** · EasyEDA, LTspice
+- **Schematic design and circuit simulation** · Cadence Virtuoso, Spectre, EasyEDA, LTspice
 - **Development environment** · Git, Linux
 
 ## GitHub statistics
@@ -118,7 +109,7 @@ I’m interested in exchanging design notes on FPGA signal chains, RTL verificat
   <strong>Email:</strong> <a href="mailto:shashankcr194@gmail.com">shashankcr194@gmail.com</a><br />
   <strong>Phone:</strong> <a href="tel:+919019756643">+91 90197 56643</a><br />
   <strong>GitHub:</strong> <a href="https://github.com/shashank194">@shashank194</a>
-  <!-- <br /><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/YOUR_HANDLE/">Shashank</a> -->
+  <br /><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shashank-c-r-924b83254/">Shashank C R</a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=shashank194&amp;label=Profile%20views&amp;color=135BA5&amp;style=flat-square" alt="Estimated profile views, not unique visitors" />

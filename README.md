@@ -2,9 +2,10 @@
   <img src="./fpga-header.png" width="100%" alt="Shashank — FPGA / RTL Design Engineer at N Space Tech. Digital signal processing and embedded systems." />
 </p>
 <p align="center">
-  <strong>From sampled signals to cycle-accurate RTL.</strong>
+  <strong>FPGA design for defence and aerospace</strong> · Real-time DSP · Hardware integration
 </p>
 <p align="center">
+  <a href="https://shashank194.github.io/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/shashank-c-r-924b83254/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="#featured-engineering-projects">Projects</a> &nbsp;·&nbsp;
   <a href="#professional-experience">Experience</a> &nbsp;·&nbsp;
@@ -14,9 +15,9 @@
 
 ## About me
 
-I’m **Shashank C R**, an FPGA Design Engineer at **N Space Tech**. I work on digital signal processing and RTL design, from capturing ADC samples to moving data through FPGA pipelines.
+I’m **Shashank C R**, an FPGA Design Engineer working on **defence and aerospace projects** at [N Space Technology Pvt. Ltd.](https://www.nspacetech.in/). I design digital systems for video telemetry, telemetry boresight transmitters, gated integration and digital frequency synthesis.
 
-Two questions guide my verification work: Does the hardware produce the same samples as the reference model? What happens when the next stage stops accepting data?
+I turn signal processing algorithms into synthesizable RTL and integrate them with data converters, memory and network interfaces. Two questions guide my verification work: Do the output samples match the reference model? What happens when the next stage stops accepting data?
 
 ## Featured engineering projects
 
@@ -33,7 +34,7 @@ I implemented a 100-tap filter in Verilog using ten phases of ten taps each. It 
 
 I built an LVDS receiver that combines four 16-bit samples into a 64-bit AXI4-Stream transfer. An asynchronous FIFO connects the ADC and DMA clock domains.
 
-**Verification status:** All 12 ADC-to-FIFO simulation checks passed at 125 MSPS, including backpressure, overflow detection and reset recovery. The design routed in Vivado 2026.1, but input hold timing remains open. I haven’t tested it on hardware.
+**RTL simulation:** All 12 ADC-to-FIFO checks passed at 125 MSPS, including backpressure, overflow detection and reset recovery.
 
 ### RTL and analog IC design
 
@@ -42,9 +43,20 @@ I built an LVDS receiver that combines four 16-bit samples into a 64-bit AXI4-St
 
 ## Professional experience
 
+### FPGA Design Engineer · N Space Technology Pvt. Ltd.
+
+**Defence and aerospace electronics** · Sep 2026 – Present
+
+- **RTL development:** I write Verilog and SystemVerilog for pipelined datapaths, state machines and FIFOs, including the control logic for resets and clock domain crossings.
+- **Signal processing:** I implement FIR filters, decimation, interpolation, FFT processing and Golay sequence correlation. I compare fixed-point results with MATLAB models to assess quantization error.
+- **System integration:** I connect ADCs, DACs and STM32 controllers to FPGA logic, integrate Ethernet and UDP interfaces, and buffer samples in FIFOs and DDR3 memory.
+- **Verification and implementation:** I build testbenches in QuestaSim and Vivado Simulator, check sample counts and data rates, review timing and utilization after implementation, and debug hardware with ILA captures.
+- **Technical reviews:** I translate customer specifications into interface requirements, review schematics and component choices with hardware teams, and write design documents and test reports.
+
+### Previous roles
+
 | Role | Organization | Period |
 | :--- | :--- | :--- |
-| FPGA Design Engineer | N Space Tech | Sep 2026 – Present |
 | Analyst · VLSI | Capgemini Engineering | Nov 2025 – May 2026 |
 | System Design Engineer | Traxmic Solutions | Dec 2024 – May 2025 |
 | Java Intern | VaultofCodes | Oct 2023 – Nov 2023 |
@@ -64,16 +76,16 @@ New Horizon College of Engineering, Bengaluru · 2021–2025
 
 | Area | Engineering focus |
 | :--- | :--- |
-| HDL &amp; RTL design | Synchronous logic, state machines, pipelining, simulation and verification |
-| FPGA platforms | Xilinx Zynq SoC, processing system (PS) and programmable logic (PL) partitioning |
-| DSP &amp; signal processing | Fixed-point arithmetic, FIR filters, decimation, interpolation, ADC/DAC interfacing |
-| Communication protocols | AXI4, AXI4-Lite, AXI4-Stream, UART, SPI, I²C, Ethernet |
-| EDA &amp; development tools | FPGA synthesis and implementation, RTL simulation, signal modeling and circuit analysis |
-| Programming languages | Verilog and SystemVerilog for hardware design; Python, C and MATLAB for reference models |
+| RTL design | Verilog, SystemVerilog, synchronous logic, pipelining, clock domain crossings and reset architecture |
+| FPGA platforms | Zynq-7000 PS–PL integration, AXI4, AXI4-Lite, AXI4-Stream and DMA |
+| Signal processing | Fixed-point arithmetic, multirate FIR filters, FFTs, power spectral density and correlation |
+| Hardware interfaces | ADCs, DACs, LVDS, DDR3, STM32, UART, SPI, I²C, RS-422, Ethernet and UDP |
+| FPGA IP | FIR Compiler, DDS Compiler, Clocking Wizard, FIFO Generator and Integrated Logic Analyzer |
+| Software and modelling | C, Embedded C, Python and MATLAB |
 
 ## Engineering tools
 
-- **RTL implementation and simulation** · Vivado, XSim, QuestaSim
+- **RTL implementation and simulation** · Vivado, Quartus, XSim, QuestaSim
 - **DSP modeling** · MATLAB / Simulink
 - **Schematic design and circuit simulation** · Cadence Virtuoso, Spectre, EasyEDA, LTspice
 - **Development environment** · Git, Linux

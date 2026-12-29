@@ -63,12 +63,19 @@ My focus was **RTL design and design verification**.
 - **Design verification:** I simulated the RTL in Vivado and checked the result and status flags (zero, carry, negative and overflow) against the expected behaviour for each operation.
 - **Debugging and synthesis:** I traced signals in testbench waveforms and inspected the synthesized netlist to see how Vivado mapped the RTL into hardware.
 
-### Earlier roles
+### System Design Engineer · Traxmic Solutions Pvt. Ltd.
 
-| Role | Organization | Period |
-| :--- | :--- | :--- |
-| System Design Engineer | Traxmic Solutions | Dec 2024 – May 2025 |
-| Java Intern | VaultofCodes | Oct 2023 – Nov 2023 |
+**Bengaluru** · Dec 2024 – May 2025
+
+I contributed to a **wearable biosignal acquisition prototype** that combined forehead EEG electrodes with a MAX30102 optical sensor for pulse monitoring (PPG).
+
+- **Signal conditioning:** Our team used amplification and filtering to separate weak EEG signals from noise.
+- **Embedded integration:** We assembled the prototype and interfaced the sensors with a microcontroller for real-time data acquisition.
+- **Testing and documentation:** We reviewed EEG and PPG waveforms, investigated signal distortion and documented test results for design reviews.
+
+### Java Intern · VaultofCodes
+
+Oct 2023 – Nov 2023
 
 ## Education
 

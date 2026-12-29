@@ -57,10 +57,10 @@ I built an LVDS receiver that combines four 16-bit samples into a 64-bit AXI4-St
 
 **Bengaluru** · Nov 2025 – May 2026
 
-My focus was **RTL design and design verification**. One example I published during this period was a [16-bit Verilog ALU](https://shashank194.github.io/#verilog-alu).
+My focus was **RTL design and design verification**.
 
 - **RTL design:** I implemented addition, subtraction, bitwise AND, OR and XOR, and logical shifts in synthesizable Verilog.
-- **Design verification:** I simulated the ALU in Vivado and checked the result and status flags (zero, carry, negative and overflow) against the expected behaviour for each operation.
+- **Design verification:** I simulated the RTL in Vivado and checked the result and status flags (zero, carry, negative and overflow) against the expected behaviour for each operation.
 - **Debugging and synthesis:** I traced signals in testbench waveforms and inspected the synthesized netlist to see how Vivado mapped the RTL into hardware.
 
 ### Earlier roles

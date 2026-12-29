@@ -53,7 +53,7 @@ I built an LVDS receiver that combines four 16-bit samples into a 64-bit AXI4-St
 - **Verification and implementation:** I build testbenches in QuestaSim and Vivado Simulator, check sample counts and data rates, review timing and utilization after implementation, and debug hardware with ILA captures.
 - **Technical reviews:** I translate customer specifications into interface requirements, review schematics and component choices with hardware teams, and write design documents and test reports.
 
-### VLSI Analyst · Capgemini Engineering
+### VLSI Analyst · [Capgemini Engineering](https://www.capgemini.com/about-us/who-we-are/our-brands/capgemini-engineering/)
 
 **Bengaluru** · Nov 2025 – May 2026
 
